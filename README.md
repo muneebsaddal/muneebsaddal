@@ -1,6 +1,6 @@
 I build AI agents and computer vision systems, and I work with customers to get them into production.
 
-[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal) · [Upwork](https://www.upwork.com/freelancers/~016f0da4f6e2a55079)
+[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal)
 
 ## Areas of Work
 
@@ -39,7 +39,7 @@ I work directly with customers from the first requirements to rollout, and I kee
 
 - Data Scientist in industrial computer vision, remote for a company in Germany (2025 to now)
 - Freelance AI Engineer on Upwork, 100% Job Success (2025 to now)
-- Managing Partner at Floreat Enterprises, a surgical instruments export business (2020 to 2025)
+- Managing Partner at Floreat Enterprises (2020 to 2025)
 - Software Engineer at Emumba, React and TypeScript (2022)
 - B.S. Computer Science, NUST (2020)
 
