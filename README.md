@@ -1,4 +1,7 @@
-![Most of my engineering work runs through agents I built. I review what they make and ship it.](assets/header.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="I build software that runs in production, and I use my own agents for the routine parts." src="assets/header-light.png">
+</picture>
 
 I build AI agents and computer vision systems, and I work with customers to get them into production.
 
