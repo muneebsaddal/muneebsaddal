@@ -1,3 +1,5 @@
+![Most of my engineering work runs through agents I built. I review what they make and ship it.](assets/header.png)
+
 I build AI agents and computer vision systems, and I work with customers to get them into production.
 
 [saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal)
