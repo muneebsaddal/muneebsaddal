@@ -11,7 +11,7 @@ I build AI agents and computer vision systems, and I work with customers to get 
 
 ### Agent Systems
 
-My agents take routine engineering work from the first request to a deployed change. When a change needs a person's approval, the agent asks for it before merging.
+My agents take routine engineering work from the first request to a deployed change. When a change needs a person's approval, the agent asks for it before merging. The same setup now runs for a whole engineering team.
 
 ### Computer Vision
 
