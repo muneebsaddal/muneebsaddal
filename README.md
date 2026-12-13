@@ -36,7 +36,7 @@ I build AI systems that take real work off people's hands, roll them out to whol
 
 - **Data Scientist, industrial computer vision (2025 to now).** Remote, Germany.
 - **Freelance AI Engineer, Upwork (2025 to now).** 100% Job Success.
-- **Managing Partner, Floreat Enterprises (2020 to 2025).** Surgical instruments export business.
+- **Managing Partner, Floreat Enterprises (2020 to 2025).**.
 - **Software Engineer, Emumba (2022).** React and TypeScript.
 - **B.S. Computer Science, NUST (2020).**
 
