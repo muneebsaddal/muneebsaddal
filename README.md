@@ -1,43 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Muhammad Muneeb Arshad, Forward Deployed AI Engineer. Agent systems, computer vision and customer delivery." width="100%">
-</picture>
+I build AI agents and computer vision systems, and I work with customers to get them into production.
 
-[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal)
+[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal) · [Upwork](https://www.upwork.com/freelancers/~016f0da4f6e2a55079)
 
-I build AI systems that take real work off people's hands, roll them out to whole teams, and work with customers until they run in production.
+## Areas of Work
 
-## Focus
+### Agent Systems
 
-| Agent systems | Computer vision | Customer delivery |
+My agents take routine engineering work from the first request to a deployed change. When a change needs a person's approval, the agent asks for it before merging.
+
+### Computer Vision
+
+I build inspection models for production lines, from data collection and labelling through to running on the line. Synthetic data covers the defects that rarely show up in real images.
+
+### Customer Delivery
+
+I work directly with customers from the first requirements to rollout, and I keep improving the system after their team starts relying on it.
+
+## Projects
+
+| Project | Description | Type |
 |---|---|---|
-| Agents that take routine engineering work from request to deployed change, with a person approving where it matters. | Inspection models from data and labelling to the production line, with synthetic data for rare defects. | Working with the customer to turn a problem into a system their team uses every day. |
+| Production line vision | Defect detection and barcode reading that run on the camera | Client |
+| [Spine X-ray segmentation](https://github.com/muneebsaddal/X-ray-Spine-Segmentation) | Segments vertebrae in 2D X-rays, trained on synthetic X-rays generated from CT scans | Client |
+| [Floor plan audit](https://github.com/muneebsaddal/AI-Architecture-Plan-Auditor) | Checks architectural floor plans against green building standards with vision models and an LLM | Client |
+| [Agent operations platform](https://github.com/muneebsaddal/AI-Business-Automation-Platform) | Turns a plain-English business task into steps, runs them with tools and shows progress live | Open source |
+| Procurement ERP | Takes purchase requests through approval, documents and renewals, with an audit trail | Product |
+| Dental practice software | Appointment booking with SMS reminders, tooth charts, treatment plans and billing | Product |
 
-## Selected Work
+## Technical Skills
 
-| Project | What it does | Type |
-|---|---|---|
-| Production line vision | Defect detection and barcode reading running on the camera itself | Client |
-| [Spine X-ray segmentation](https://github.com/muneebsaddal/X-ray-Spine-Segmentation) | 2D spine segmentation from a 3D model, trained on synthetic X-rays made from CT | Client |
-| [Floor plan audit](https://github.com/muneebsaddal/AI-Architecture-Plan-Auditor) | Vision AI and LLM reasoning check floor plans against green building standards | Client |
-| [Agent operations platform](https://github.com/muneebsaddal/AI-Business-Automation-Platform) | Plain-English tasks planned, run with tools, checked and streamed live | Open source |
-| Procurement ERP | Purchase requests through approval, documents and renewals, with a full audit trail | Product |
-| Dental practice software | Bookings with SMS reminders, tooth charts, treatment plans and billing | Product |
-
-## Tools
-
-- **Agents:** Claude, OpenAI, LangGraph, MCP, n8n
-- **Vision:** PyTorch, YOLO, nnU-Net, OpenCV
-- **Engineering:** Python, TypeScript, C#, React, ASP.NET Core, PostgreSQL, Docker
+- Agents: Claude, OpenAI, LangGraph, MCP, n8n
+- Computer vision: PyTorch, YOLO, nnU-Net, OpenCV
+- Software: Python, TypeScript, C#, React, ASP.NET Core, PostgreSQL, Docker
 
 <details>
-<summary><b>Background</b></summary>
+<summary>Experience and education</summary>
 <br>
 
-- **Data Scientist, industrial computer vision (2025 to now).** Remote, Germany.
-- **Freelance AI Engineer, Upwork (2025 to now).** 100% Job Success.
-- **Managing Partner, Floreat Enterprises (2020 to 2025).**.
-- **Software Engineer, Emumba (2022).** React and TypeScript.
-- **B.S. Computer Science, NUST (2020).**
+- Data Scientist in industrial computer vision, remote for a company in Germany (2025 to now)
+- Freelance AI Engineer on Upwork, 100% Job Success (2025 to now)
+- Managing Partner at Floreat Enterprises, a surgical instruments export business (2020 to 2025)
+- Software Engineer at Emumba, React and TypeScript (2022)
+- B.S. Computer Science, NUST (2020)
 
 </details>
