@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Muhammad Muneeb Arshad, Forward Deployed AI Engineer. Agent systems, computer vision and customer delivery." width="100%">
 </picture>
 
-[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal) · [Upwork](https://www.upwork.com/freelancers/~016f0da4f6e2a55079)
+[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal)
 
 I build AI systems that take real work off people's hands, roll them out to whole teams, and work with customers until they run in production.
 
