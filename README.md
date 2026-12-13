@@ -1,64 +1,43 @@
-<img src="assets/hero.svg" alt="Muhammad Muneeb Arshad. AI engineer. Real problems to production systems." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Muhammad Muneeb Arshad, Forward Deployed AI Engineer. Agent systems, computer vision and customer delivery." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://saddal.dev"><img src="https://img.shields.io/badge/saddal.dev-0b1220?style=for-the-badge&logo=googlechrome&logoColor=white" alt="saddal.dev"></a>
-  <a href="https://linkedin.com/in/muneebsaddal"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.upwork.com/freelancers/~016f0da4f6e2a55079"><img src="https://img.shields.io/badge/Upwork-100%25%20Job%20Success-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork, 100% Job Success"></a>
-</p>
+[saddal.dev](https://saddal.dev) · [LinkedIn](https://linkedin.com/in/muneebsaddal) · [Upwork](https://www.upwork.com/freelancers/~016f0da4f6e2a55079)
 
-I run computer vision projects for manufacturers at Elunic, Germany, and build the AI tools around them. I take a project from the first conversation to a model or agent running in production, then keep improving it. Open to forward deployed and applied AI roles.
+I build AI systems that take real work off people's hands, roll them out to whole teams, and work with customers until they run in production.
 
-## Delivery Process
+## Focus
 
-```mermaid
-flowchart LR
-    A[Problem on the floor] --> B[Data and labelling standards]
-    B --> C[Model or agent]
-    C --> D[Evaluation the customer can read]
-    D --> E[Production rollout]
-    E --> F[Monitoring and feedback]
-    F --> B
-```
+| Agent systems | Computer vision | Customer delivery |
+|---|---|---|
+| Agents that take routine engineering work from request to deployed change, with a person approving where it matters. | Inspection models from data and labelling to the production line, with synthetic data for rare defects. | Working with the customer to turn a problem into a system their team uses every day. |
 
 ## Selected Work
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/agent.svg" alt="Autonomous AI Developer Agent" width="100%"></td>
-    <td width="50%"><img src="assets/line-vision.svg" alt="Production Line Vision" width="100%"></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/muneebsaddal/Padel-Analytics-System"><img src="assets/padel.svg" alt="Padel Video Analytics" width="100%"></a></td>
-    <td><a href="https://github.com/muneebsaddal/X-ray-Spine-Segmentation"><img src="assets/spine.svg" alt="Spine X-ray Segmentation" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/muneebsaddal/AI-Architecture-Plan-Auditor"><img src="assets/plan-audit.svg" alt="Floor Plan Sustainability Audit" width="100%"></a></td>
-    <td><a href="https://github.com/muneebsaddal/AI-Business-Automation-Platform"><img src="assets/agent-platform.svg" alt="Agent Operations Platform" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td><img src="assets/erp.svg" alt="Procurement ERP" width="100%"></td>
-    <td><img src="assets/dental.svg" alt="Dental Practice Software" width="100%"></td>
-  </tr>
-</table>
-
-Blue is my work at Elunic, green is client work, purple is open source and amber is my own products. Click a card to open its code. The rest is private.
+| Project | What it does | Type |
+|---|---|---|
+| Production line vision | Defect detection and barcode reading running on the camera itself | Client |
+| [Spine X-ray segmentation](https://github.com/muneebsaddal/X-ray-Spine-Segmentation) | 2D spine segmentation from a 3D model, trained on synthetic X-rays made from CT | Client |
+| [Floor plan audit](https://github.com/muneebsaddal/AI-Architecture-Plan-Auditor) | Vision AI and LLM reasoning check floor plans against green building standards | Client |
+| [Agent operations platform](https://github.com/muneebsaddal/AI-Business-Automation-Platform) | Plain-English tasks planned, run with tools, checked and streamed live | Open source |
+| Procurement ERP | Purchase requests through approval, documents and renewals, with a full audit trail | Product |
+| Dental practice software | Bookings with SMS reminders, tooth charts, treatment plans and billing | Product |
 
 ## Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,ts,react,dotnet,cs,postgres,redis,docker,linux,gitlab&perline=14" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, TypeScript, React, .NET, C#, PostgreSQL, Redis, Docker, Linux, GitLab">
-</p>
-
-LangGraph · LangChain · Claude · OpenAI API · Ollama · n8n · RAG · YOLO · DETR · Mask R-CNN · nnU-Net · OCR · pose estimation
+- **Agents:** Claude, OpenAI, LangGraph, MCP, n8n
+- **Vision:** PyTorch, YOLO, nnU-Net, OpenCV
+- **Engineering:** Python, TypeScript, C#, React, ASP.NET Core, PostgreSQL, Docker
 
 <details>
 <summary><b>Background</b></summary>
 <br>
 
-- **Data Scientist, Elunic GmbH (2025 to now).** Computer vision quality control for manufacturers, plus the internal AI developer agent, the model and data platform, and a hub where customers follow their projects.
-- **Freelance AI engineer, Upwork (2025 to now).** 100% Job Success and 5-star reviews.
-- **Managing Partner, Floreat Enterprises (2020 to 2025).** Ran sales, operations and cost control for a surgical instruments export business selling internationally.
-- **Software Engineer, Emumba (2022).** Production React and TypeScript features and CI/CD pipelines.
-- **B.S. Computer Science, NUST (2016 to 2020).** Machine Learning Specialization, DeepLearning.AI and Stanford Online (2025).
+- **Data Scientist, industrial computer vision (2025 to now).** Remote, Germany.
+- **Freelance AI Engineer, Upwork (2025 to now).** 100% Job Success.
+- **Managing Partner, Floreat Enterprises (2020 to 2025).** Surgical instruments export business.
+- **Software Engineer, Emumba (2022).** React and TypeScript.
+- **B.S. Computer Science, NUST (2020).**
 
 </details>
